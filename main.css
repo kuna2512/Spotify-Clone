@@ -1,0 +1,602 @@
+/* Global Styles */
+body {
+    background-color: black;
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+}
+.border{
+    border:1px solid red;
+}
+.color{
+    color:white;
+}
+/* Header Layout */
+header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 99.8%;
+    height: 60px;
+    display: flex;
+    align-items: center;
+    /* padding: 0 20px; */
+    background-color: black; /* Ensure the background covers the content behind */
+    z-index: 1000; /* Keeps it on top of all other content */
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.4); /* Optional shadow for depth */
+}
+
+
+/* Head One */
+.head-one {
+    display: flex;
+    align-items: center;
+    width:4%;
+}
+
+.img-1 {
+    margin-left: 20px;
+}
+
+/* Head Two - Navigation */
+.head-two {
+    display: flex;
+    width: 35.6%;
+    margin-left:20px;
+
+    
+}
+
+.home ul {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 0;
+    margin: 0;
+}
+
+.home ul li {
+    display: flex;
+    list-style: none;
+    display: flex;
+    align-items: center;
+    color: white;
+}
+
+.home-logo {
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    background-color: rgb(42, 42, 42);
+
+}
+
+.white-home {
+    width: 25px;
+    margin: 0 0 0 11.5px;
+    cursor: pointer;
+}
+
+.search-item {
+    display: flex;
+    align-items: center;
+}
+
+.search {
+    width: 445px;
+    height: 45px;
+    border-radius: 50px;
+    background-color: rgb(42, 42, 42);
+    border: none;
+    padding-left: 40px;
+    color: white;
+}
+.search::placeholder {
+    color: gray;
+    font-weight: bold;       /* Use font-weight instead of font-style */
+    font-size: 16px;         /* Use a specific value */
+    text-indent: 10px;       /* This adds left spacing inside the placeholder */
+}
+.white-search {
+    position: relative;
+    left: -468px;
+    width: 20px;
+    cursor: pointer;
+
+}
+
+.line {
+    background-color: white;
+    width: 2px;
+    height: 22.5px;
+    margin: 0 10px;
+    opacity:1;
+    margin-left:-85px;
+}
+.white-file {
+    width: 25px;
+    cursor: pointer;
+
+}
+
+/* Head Three */
+.head-three {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    float:right;
+    width: 40.3%;
+    position:absolute;
+    right:0;
+}
+
+.head-three .isl {
+    display: flex;
+    gap: 10px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    color: white;
+    
+}
+.psd{
+    display: flex;
+    gap:5px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    color: white;
+}
+.premium {
+    width:70px;
+    display:flex;
+    justify-content:space-around;
+    align-items: center;
+    color:white;
+    cursor:pointer;
+}
+.premium:hover{
+    font-weight:bold;
+}
+.supp {
+    width:62px;
+    display:flex;
+    justify-content:space-around;
+    align-items: center;
+    gap:10px;
+    color:white;
+    cursor:pointer;
+}
+.supp:hover{
+    font-weight:bold;
+}
+.down {
+    width:80px;
+    display:flex;
+    justify-content:space-around;
+    align-items: center;
+    color:white;
+    cursor:pointer;
+}
+.down:hover{
+    font-weight:bold;
+}
+
+.pilor{
+    margin-right:10px;
+    width:3px;
+    height:30px;
+    background-color: white;
+    margin-top:7.5px;
+    margin-left:15px;
+}
+.app {
+    display: flex;
+    justify-content:space-around;
+    align-items: center;
+    gap: 5px;
+    width:115px;
+    cursor:pointer;
+}
+.app:hover{
+    font-weight:bold;
+}
+.white-download {
+    width: 20px;
+}
+.sign{
+    display:flex;
+    justify-content: space-around;
+    align-items:center;
+    cursor:pointer;
+    width:70px;
+}
+
+.sign:hover{
+    font-weight:bolder;
+}
+.login{
+    display:flex;
+    justify-content:space-around;
+    align-items: center;
+    width:105px;
+    height:45px;
+    cursor:pointer;
+    color:black;
+}
+.login h4{
+    display:flex;
+    justify-content: space-around;
+    align-items: center;
+    background-color: white;
+    width:90px;
+    height:39px;
+    border-radius:30px;
+    font-size: 15px;
+}
+.login h4:hover{
+    width:94px;
+    height:40px;
+    font-size:16px;
+}
+
+/* Section Layout */
+section {
+    display: flex;
+    justify-content: space-around;
+    padding: 2px;
+    margin-top:59px;
+}
+
+.box {
+    width: 99.7%;
+    display: flex;
+}
+
+/* First Sidebar */
+.first {
+    position: fixed;
+    top: 70px; /* adjust if your header is 60px + 10px gap */
+    left: 5px;
+    width: 370px;
+    height: calc(89.5vh - 70px); /* full height minus header */
+    background-color: rgb(18, 18, 18);
+    border-radius: 15px;
+    color: white;
+    margin-top:-7px;
+    padding: 15px;
+    box-sizing: border-box;
+    overflow-y: auto; /* scrolls if content overflows */
+    z-index: 999; /* ensure it stays under header but above main content */
+}
+
+
+.first-one {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 60px;
+}
+
+.lib {
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.create .circle {
+    background-color: rgb(42, 42, 42);
+    padding: 5px 15px;
+    border-radius: 20px;
+    cursor: pointer;
+}
+.two{
+    height:250px;
+    overflow-y: scroll;
+}
+.first-two .list,
+.first-three .podcast {
+    background-color: rgb(31, 31, 31);
+    margin: 15px 0;
+    border-radius: 10px;
+    padding: 15px;
+    width: 95%;
+    box-sizing: border-box;
+}
+.ddd {
+    margin-bottom: 10px;
+    font-size: 16px;
+}
+.dd {
+    display: block;
+    margin-bottom: 10px;
+}
+
+.playlist,
+.browse {
+    background-color: white;
+    color: black;
+    border-radius: 20px;
+    width: fit-content;
+    padding: 10px 20px;
+    cursor: pointer;
+}
+
+
+.three ul {
+    width:250px;
+    margin-top: 40px;
+    display: flex;
+    flex-wrap: wrap;
+    list-style: none;
+    column-gap: 25px;
+    row-gap:25px;
+}
+.three ul {
+    margin-top: 30px;
+    margin-left: 20px;
+    padding-left: 0;
+    display: flex;
+    flex-wrap: wrap;
+    list-style: none;
+    font-size: 10px;
+}
+.lang{
+    margin-top:20px;
+    border:1px solid red;
+    width:120px;
+    height:40px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    border-radius: 25px;
+}
+.lang:hover{
+    background-color:rgb(255, 0, 0, 0.5);
+}
+.white-internet{
+    width:25px;
+}
+.white-internet:hover{
+    width:26.5px;
+}
+/* Second Panel */
+.second {
+    position: fixed;
+    top: 60px; /* below fixed header (assumed height: 60px + spacing) */
+    right: 0;
+    width: 75.2%;
+    height: 555px;
+    background-color: rgb(18, 18, 18);
+    border-radius: 15px;
+    padding: 15px;
+    box-sizing: border-box;
+    overflow-y: auto; /* scroll inside if content overflows */
+}
+
+.sec-two{
+    height:2500px;
+}
+.editor .feature .chart .panjabi .india .shows {
+    display: flex;
+    justify-content: flex-start;
+    width: 100%;
+    color: white;
+    text-align: center;
+}
+
+
+.editor .feature .chart .panjabi .india .shows h1 {
+    color: white;
+    margin-left:10px;
+}
+
+.show-all{
+    display:flex;
+    margin-top:-45px;
+    margin-right:10px;
+    height:30px;
+    float:right;
+    color:white;
+    border-radius:20px;
+    background-color: rgb(24, 24, 24);
+}
+.song-list {
+    display: flex;
+    justify-content: flex-start;
+    overflow-y:hidden;
+    /* flex-wrap: wrap; Allows wrapping on smaller screens */
+    gap: 16px;       /* Adds spacing between cards */
+}
+.card {
+    position: relative;
+    border-radius: 10px;
+    padding: 10px;
+    width: 172px;
+    height: 210px;
+    background-color: rgb(31, 31, 31);
+    flex-wrap: wrap;
+}
+.artist_card {
+    position: relative;
+    border-radius: 10px;
+    padding: 10px;
+    width: 172px;
+    height: 210px;
+    background-color: rgb(31, 31, 31);
+    flex-wrap: wrap;
+}
+.card-bigger{
+    position:relative;
+    border-radius:10px;
+    padding:10px;
+    width:172px;
+    height:250px;
+    background-color: rgb(31, 31, 31);
+    flex-wrap:wrap;
+}
+.card:hover{
+    opacity:1;
+}
+.card img {
+    width: 170px;
+    border-radius: 10px;
+}
+.artist_card img {
+    width: 170px;
+    border-radius: 50%;
+    
+}
+.card-bigger img {
+    width: 170px;
+    border-radius: 10px;
+}
+.card h3 {
+    color: white;
+    font-size: 15px;
+}
+.card-bigger h3 {
+    color: white;
+    font-size: 15px;
+    margin:0;
+    margin-top:7px;
+}
+.card p {
+    color: white;
+    margin: 0;
+    width: 170px;
+    font-size:14px;
+}
+.card-bigger p {
+    color: white;
+    margin: 0;
+    width: 170px;
+    font-size:14px;
+    margin-top:10px;
+}
+.icon-container {
+    background-color: green;
+    width: 50px;
+    height: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50%;
+    position: absolute;
+    right:18px;
+    top:175px;
+    opacity: 0;
+    transition:all 0.1s ease-out; 
+}
+.card .icon-container:hover{
+    position:absolute;
+    top:125px;
+    opacity: 1;
+}
+
+.line1{
+    margin-top:60px;
+    height:0.5px;
+    background-color: white;
+}
+.box2{
+    display:flex;
+    justify-content: flex-start;
+    margin-top:60px;
+}
+.info{
+    display:flex;
+    height:214px;
+    width:904px;
+    color:white;
+}
+.info div{
+    margin-left:80px;
+}
+.info h4{
+    margin-top:0;
+}
+.info p{
+    font-size:14px;
+}
+.social{
+    height:214px;
+    width:200px;
+}
+.social img{
+    background-color: red;
+    border-radius:50%;
+    padding:10px;
+    margin-left:12px;
+    width:25px;
+}
+.policy{
+    margin-top:40px;
+    height:30px;
+}
+/* Footer */
+footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top:36.3vw;
+    margin-left:7px;
+    width: 99.3%;
+    height: 70px;
+    background-image: -webkit-gradient(linear, left top, right top, from(#af2896), to(#509bf5));
+    background-image: linear-gradient(90deg, #af2896, #509bf5);
+    color: white;
+}
+
+.f-one{
+    row-gap:20px;
+
+}
+.preview, .get{
+    padding:0;
+    margin:0;
+    margin-left:10px;
+}
+.f-two > div {
+    margin-right: 10px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    width:170px;
+    height:45px;
+}
+
+/* Inner clickable/button-like container */
+.f-two div > div {
+    background-color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 40px;
+    width: 160px;
+    border-radius: 30px;
+    /* transition: all 0.3s ease; */
+    cursor: pointer;
+}
+
+/* Hover effect on inner div, not outer */
+.f-two div > div:hover {
+    width: 165px;
+    height: 42px;
+}
+
+/* Text styling */
+.f-two h3 {
+    font-size: 16px;
+    margin: 0;
+}
+
+/* Gradient text */
+.gradient-text {
+    background: linear-gradient(to right, #af2896, #509bf5);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    color: transparent;
+}
+
+

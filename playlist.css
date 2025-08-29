@@ -1,0 +1,516 @@
+/* Global Styles */
+body {
+    overflow: hidden;
+    background-color: black;
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+}
+.border{
+    border:1px solid red;
+}
+.color{
+    color:white;
+}
+/* Header Layout */
+header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 99.8%;
+    height: 60px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    /* padding: 0 20px; */
+    background-color: black; /* Ensure the background covers the content behind */
+    z-index: 1000; /* Keeps it on top of all other content */
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.4); /* Optional shadow for depth */
+}
+
+
+/* Head One */
+.head-one {
+    display: flex;
+    align-items: center;
+    width:33.3%;
+}
+
+.img-1 {
+    margin-left: 20px;
+}
+
+/* Head Two - Navigation */
+.head-two {
+    display: flex;
+    align-items: center;
+    width: 33.3%;
+}
+
+.home ul {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 0;
+    margin: 0;
+}
+
+.home ul li {
+    list-style: none;
+    display: flex;
+    align-items: center;
+    color: white;
+}
+
+.home-logo {
+    width: 48px;
+    height: 48px;
+    margin-left: -40px;
+    border-radius: 50%;
+    background-color: rgb(42, 42, 42);
+
+}
+
+.white-home {
+    width: 25px;
+    margin: 0 0 0 11.5px;
+    cursor: pointer;
+}
+
+.search-item {
+    display: flex;
+    align-items: center;
+}
+
+.search {
+    width: 445px;
+    height: 45px;
+    border-radius: 50px;
+    background-color: rgb(42, 42, 42);
+    border: none;
+    padding-left: 40px;
+    color: white;
+}
+.search::placeholder {
+    color: gray;
+    font-weight: bold;       /* Use font-weight instead of font-style */
+    font-size: 16px;         /* Use a specific value */
+    text-indent: 10px;       /* This adds left spacing inside the placeholder */
+}
+.search-img {
+    width:20px;
+    position: relative;
+    left: -468px;
+    width: 20px;
+    cursor: pointer;
+
+}
+.line {
+    background-color: white;
+    width: 2px;
+    height: 22.5px;
+    margin: 0 10px;
+    opacity:1;
+    margin-left:-85px;
+}
+
+.white-file {
+    width: 25px;
+    cursor: pointer;
+
+}
+
+/* Head Three */
+.head-three {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    width: 33.3%;
+}
+
+.head-three ul {
+    display: flex;
+    gap: 15px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    color: white;
+}
+
+.premium {
+    background-color: white;
+    color: black;
+    border-radius: 20px;
+    height: 30px;
+    padding: 0 15px;
+    display: flex;
+    align-items: center;
+    margin-top:11px;
+    margin-right:10px;
+}
+
+.premium span {
+    font-size: 14px;
+
+}
+
+.app {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    border: 2px solid white;
+    padding: 0 18px;
+    border-radius: 30px;
+    margin-right:8px;
+
+}
+
+.white-download {
+    width: 20px;
+}
+
+.notify img,
+.group img {
+    width: 25px;
+    cursor: pointer;
+    margin-top:12px;
+    margin-right:8px;
+}
+
+.login-icon {
+    width: 50px;
+    height: 50px;
+    background-color: brown;
+    border-radius: 50%;
+    margin-right:15px;
+}
+
+/* Section Layout */
+main {
+    display: flex;
+    flex-direction: row; /* ensures horizontal layout */
+    width: 100%;
+    height: 100vh;
+}
+
+section {
+    display: flex;
+    justify-content: space-around;
+    padding: 2px;
+    margin-top: 59px;
+    width: 100%;
+}
+
+.box {
+    width: 99.7%;
+    display: flex;
+    justify-content: flex-start;
+    flex-direction: row; /* ensure children line up horizontally */
+}
+
+/* First Sidebar */
+.first {
+    border:1px solid red;
+    display: flex;
+    flex-direction: column;
+    position: fixed;
+    width:418px;
+    top: 70px;
+    left: 5px;
+    height: calc(89.5vh - 70px);
+    background-color: rgb(18, 18, 18);
+    border-radius: 15px;
+    color: rgb(244, 241, 241);
+    margin-top: -7px;
+    padding: 15px;
+    box-sizing: border-box;
+    overflow-y: auto;
+    z-index: 999;
+    min-width: 300px; /* optional: ensures sidebar has visible width */
+}
+
+.first-one {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 60px;
+}
+
+.lib {
+    font-size: 18px;
+    font-weight: bold;
+}
+.create{
+    display:flex;
+    gap:10px;
+}
+.circle {
+    background-color: rgb(42, 42, 42);
+    padding: 5px 15px;
+    border-radius: 20px;
+    cursor: pointer;
+}
+.maximize{
+    width:30px;
+    display: flex;
+    justify-content: center;
+    border-radius: 50%;
+
+}
+.create img{
+    width:15px;
+    
+}
+.first-tw{
+    width:100px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height:30px;
+    border-radius: 20px;
+    background-color: rgb(42, 42, 42);
+    cursor:pointer;
+}
+.searchh{
+    padding:10px;
+    display:flex;
+    justify-content: space-between;
+    align-items: center;   
+    border:1px solid red; 
+
+}
+.search-div{
+    width:30px;
+    height:30px;
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50%;
+    cursor: pointer;
+}
+.recent{
+    width:110px;
+    height:30px;
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    gap:15px;
+    color:gray;
+    font-size:13px;
+    cursor:pointer;
+}
+.search-div:hover{
+    background-color: rgb(59, 57, 57);
+}
+.recent:hover{
+    font-size:14px;
+}
+.search-div img, .recent img{
+    width:15px;
+}
+.songList{
+    border:1px solid red;
+    width:99.5%;
+    height:375px;
+    overflow: hidden;
+
+}
+.songList ul{
+    list-style-type:decimal;
+}
+.songList ul li{
+    margin:0;
+    margin-left:-15px;
+    list-style-type:decimal;
+}
+/* Second Panel */
+.second {
+    position: fixed;
+    top: 60px; /* below fixed header (assumed height: 60px + spacing) */
+    right: 0;
+    width: 71.8%;
+    height: 555px;
+    background-color: rgb(18, 18, 18);
+    border-radius: 15px;
+    padding: 15px;
+    box-sizing: border-box;
+    overflow-y: auto; /* scroll inside if content overflows */
+}
+
+.line1{
+    margin-top:60px;
+    height:0.5px;
+    background-color: white;
+}
+.box2{
+    display:flex;
+    justify-content: flex-start;
+    margin-top:60px;
+}
+.info{
+    display:flex;
+    height:214px;
+    width:904px;
+    color:white;
+}
+.info div{
+    margin-left:80px;
+}
+.info h4{
+    margin-top:0;
+}
+.info p{
+    font-size:14px;
+}
+.social{
+    height:214px;
+    width:200px;
+}
+.social img{
+    background-color: red;
+    border-radius:50%;
+    padding:10px;
+    margin-left:12px;
+    width:25px;
+}
+.policy{
+    margin-top:40px;
+    height:30px;
+}
+/* Footer */
+footer {
+    margin-top:-76px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    width: 99.9%;
+    height: 76px;
+    background-color: rgb(24, 24, 24);
+    color: white;
+}
+
+.f-one, .f-two {
+    width:33.3%;
+    height:100%;
+    display:flex;
+    flex-direction:column;
+}
+.music-box{
+    list-style:none;
+    margin:0;
+    height:60%;
+    display:flex;
+    justify-content:center;
+    align-items: center;
+    gap:20px;
+}
+.music ul li{
+    list-style: none;
+}
+.music img{
+    width:15px;
+    cursor: pointer;
+}
+.pause img{
+    width:15px;
+    cursor:pointer;
+}
+.pause{
+    width:30px;
+    height:30px;
+    display:flex;
+    justify-content:center;
+    align-items: center;
+    background-color: gray;
+    border-radius: 50%;
+}
+.music-box2 {
+    list-style: none;
+    margin: 0;
+    height: 30%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.m-box2 {
+    gap:1.5px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin:0;
+}
+
+.b-one, .b-three, .b-four, .b-six, .b-seven, .b-nine {
+    width: 4px;
+    height: 2px;
+    background-color: gray;
+}
+
+.b-two, .b-eight {
+    width: 4px;
+    height: 15px;
+    display: flex;
+    flex-direction: column;
+    gap:3px;
+    align-items: center;
+    justify-content: center;
+}
+
+.b-five {
+    width: 418px;
+    height: 3px;
+    background-color: gray;
+    border-radius: 10px;
+    cursor:pointer;
+}
+
+.five1 {
+    width: 2px;
+    height: 3px;
+    background-color: gray;
+    display: inline-block;
+}
+.five2 {
+    width: 2px;
+    height: 3px;
+    display: inline-block;
+    background-color:gray;
+}
+.f-three {
+    width:33.3%;
+    display: flex;
+    justify-content: right;
+    align-items: center;
+    gap:10px;
+    margin-right:20px;
+}
+
+.f-three img.play {
+    width: 15px;
+    cursor: pointer;
+}
+
+.horizon {
+    width:150px;
+    height: 3px;
+    background-color: gray;
+    border-radius:10px;
+    cursor: pointer;
+}
+.f-three img.play:hover {
+    opacity: 0.7;
+    transform: scale(1.1);
+    transition: all 0.2s ease;
+}
+@media (max-width: 600px) {
+    .f-three img.play {
+        width: 16px;
+        height: 16px;
+    }
+}
+
+
+
+
+

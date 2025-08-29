@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     data-encore-id="icon"
+     role="presentation"
+     aria-hidden="true"
+     class="e-91000-icon e-91000-baseline"
+     data-testid="device-icon"
+     viewBox="0 0 24 24"
+     fill="#3BE477"
+     style="--encore-icon-fill: var(--text-bright-accent, #107434);">
+  <path d="M0 21a1 1 0 0 1 1-1h22a1 1 0 1 1 0 2H1a1 1 0 0 1-1-1M3 5a3 3 0 0 1 3-3h12a3 3 0 0 1 3 3v9a3 3 0 0 1-3 3H6a3 3 0 0 1-3-3zm3-1a1 1 0 0 0-1 1v9a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V5a1 1 0 0 0-1-1z"/>
+</svg>
